@@ -1,10 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Our Class Portal</title>
+
 <style>
 :root {
   --blue: #176ba7;
@@ -12,60 +12,64 @@
   --bg: #f1f6fc;
   --border: #dce6ef;
 }
-/* YOUR OLD CSS */
+
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
   font-family: Arial, sans-serif;
+  background: var(--bg);
 }
 
-/* PASTE NEW BOOK CSS HERE */
+/* HEADER */
 
-.book-container {
-  max-width: 500px;
-  margin: 25px auto;
-  perspective: 1500px;
-}
-
-.book {
-  position: relative;
-  width: 100%;
-  min-height: 480px;
-  background: white;
-  border-radius: 12px;
-  overflow: hidden;
-}
-
-/* Continue the remaining book CSS here */
 header {
   padding: 34px 22px 55px;
   color: white;
   background: linear-gradient(120deg,#15558b,#087bb0);
 }
+
 .eyebrow {
   letter-spacing: 3px;
   font-size: 13px;
   font-weight: bold;
 }
+
 .hero {
   display: flex;
   align-items: center;
   gap: 16px;
   margin-top: 22px;
 }
+
 .hero-icon {
   font-size: 35px;
   background: #ffffff25;
   border-radius: 22px;
   padding: 13px;
 }
-h1 { margin: 0; font-size: 32px; }
-header p { font-size: 17px; line-height: 1.5; }
+
+h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+header p {
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+/* MAIN */
+
 main {
   max-width: 800px;
   margin: -28px auto 30px;
   padding: 0 16px;
   position: relative;
 }
+
 .card {
   background: white;
   padding: 24px;
@@ -74,32 +78,53 @@ main {
   box-shadow: 0 5px 20px #16344a0a;
   margin-bottom: 18px;
 }
-h2 { margin-top: 0; font-size: 25px; }
-p { line-height: 1.6; }
+
+h2 {
+  margin-top: 0;
+  font-size: 25px;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* INPUTS AND BUTTONS */
+
 input, textarea, button {
   font: inherit;
   width: 100%;
   border-radius: 12px;
   padding: 14px;
 }
+
 input, textarea {
   border: 1px solid #cbd7e2;
   margin: 8px 0;
   background: white;
   color: var(--dark);
 }
+
 button {
   border: 0;
   cursor: pointer;
   font-weight: bold;
 }
+
 .primary {
   background: var(--blue);
   color: white;
   margin-top: 12px;
 }
-.primary:hover { background: #105481; }
-.muted { color: #6b7b89; font-size: 14px; }
+
+.primary:hover {
+  background: #105481;
+}
+
+.muted {
+  color: #6b7b89;
+  font-size: 14px;
+}
+
 .warning {
   background: #fff7e7;
   border: 1px solid #f0dca8;
@@ -108,13 +133,20 @@ button {
   padding: 16px;
   line-height: 1.6;
 }
-.hidden { display: none !important; }
+
+.hidden {
+  display: none !important;
+}
+
+/* MENU */
+
 .menu {
   display: grid;
   grid-template-columns: repeat(2, minmax(0,1fr));
   gap: 12px;
   margin-bottom: 20px;
 }
+
 .menu button {
   background: white;
   color: var(--dark);
@@ -124,12 +156,27 @@ button {
   min-height: 100px;
   box-shadow: 0 3px 10px #00000005;
 }
+
 .menu button.active {
   background: #e3f1ff;
   border: 2px solid var(--blue);
 }
-.menu .emoji { display: block; font-size: 27px; margin-bottom: 9px; }
-.menu small { display: block; font-weight: normal; color: #6b7b89; margin-top: 5px; }
+
+.menu .emoji {
+  display: block;
+  font-size: 27px;
+  margin-bottom: 9px;
+}
+
+.menu small {
+  display: block;
+  font-weight: normal;
+  color: #6b7b89;
+  margin-top: 5px;
+}
+
+/* ITEMS */
+
 .item {
   border: 1px solid var(--border);
   padding: 15px;
@@ -137,8 +184,15 @@ button {
   border-radius: 13px;
   overflow-wrap: anywhere;
 }
-.item h3 { margin: 0 0 8px; }
-.item p { margin: 5px 0; }
+
+.item h3 {
+  margin: 0 0 8px;
+}
+
+.item p {
+  margin: 5px 0;
+}
+
 .back {
   width: auto;
   background: #e9f2fb;
@@ -146,27 +200,235 @@ button {
   margin-bottom: 16px;
   padding: 10px 15px;
 }
+
+/* FOOTER */
+
 footer {
   text-align: center;
   padding: 20px 15px 35px;
   color: #708090;
 }
-footer strong { color: var(--dark); }
-@media (min-width: 600px) {
-  .menu { grid-template-columns: repeat(4,minmax(0,1fr)); }
-  h1 { font-size: 39px; }
+
+footer strong {
+  color: var(--dark);
 }
 
+/* =================================
+   PREMIUM 3D CLASS MEMORY BOOK
+================================= */
 
+.book-intro {
+  text-align: center;
+  margin: 10px 0 25px;
+}
 
+.book-intro .book-symbol {
+  font-size: 48px;
+  margin-bottom: 8px;
+}
+
+.book-container {
+  max-width: 520px;
+  margin: 30px auto;
+  perspective: 1800px;
+  text-align: center;
+}
+
+/* BOOK OUTER COVER */
+
+.book {
+  position: relative;
+  width: 100%;
+  min-height: 490px;
+  padding: 12px;
+  background: linear-gradient(
+    135deg,
+    #123b61,
+    #061d35
+  );
+  border-radius: 8px 18px 18px 8px;
+
+  box-shadow:
+    12px 15px 25px #071b3070,
+    inset 5px 0 8px #ffffff25;
+
+  transform-style: preserve-3d;
+}
+
+/* GOLDEN BOOK SPINE */
+
+.book::before {
+  content: "";
+  position: absolute;
+  left: -12px;
+  top: 5px;
+  width: 15px;
+  height: calc(100% - 10px);
+
+  background: linear-gradient(
+    90deg,
+    #b28b45,
+    #f6df9b,
+    #9c7132
+  );
+
+  border-radius: 5px 0 0 5px;
+}
+
+/* BOOK PAGE */
+
+.book-page {
+  min-height: 460px;
+
+  background: linear-gradient(
+    145deg,
+    #fffdf7,
+    #f0e8d8
+  );
+
+  border-radius: 4px 12px 12px 4px;
+  padding: 20px;
+
+  box-shadow: inset 7px 0 12px #00000010;
+
+  transform-origin: left center;
+  animation: pageOpen .5s ease;
+}
+
+.book-page h3 {
+  color: #173b5d;
+  font-family: Georgia, serif;
+  font-size: 26px;
+  margin: 8px 0 18px;
+}
+
+.book-page img {
+  width: 100%;
+  height: 290px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 5px solid white;
+
+  box-shadow: 0 8px 20px #00000025;
+}
+
+.book-page p {
+  font-family: Georgia, serif;
+  font-size: 19px;
+  color: #795a32;
+  font-style: italic;
+  margin-top: 17px;
+}
+
+/* PAGE ANIMATION */
+
+@keyframes pageOpen {
+  from {
+    opacity: .3;
+    transform: rotateY(-18deg);
+  }
+
+  to {
+    opacity: 1;
+    transform: rotateY(0);
+  }
+}
+
+/* PAGE NUMBER */
+
+.page-counter {
+  margin: 20px;
+  font-weight: bold;
+  color: #17344a;
+}
+
+/* BOOK BUTTONS */
+
+.book-controls {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.book-controls button {
+  width: 50%;
+  max-width: 180px;
+
+  background: linear-gradient(
+    135deg,
+    #176ba7,
+    #123d69
+  );
+
+  color: white;
+  padding: 14px;
+  border-radius: 30px;
+
+  box-shadow: 0 5px 12px #00000020;
+  transition: transform .2s, background .2s;
+}
+
+.book-controls button:hover:not(:disabled) {
+  transform: translateY(-3px);
+}
+
+.book-controls button:disabled {
+  opacity: .4;
+  cursor: not-allowed;
+}
+
+/* BOOK DESCRIPTION */
+
+.book-footer {
+  text-align: center;
+  color: #708090;
+  font-size: 13px;
+  margin-top: 25px;
+}
+
+/* RESPONSIVE */
+
+@media (min-width: 600px) {
+  .menu {
+    grid-template-columns: repeat(4,minmax(0,1fr));
+  }
+
+  h1 {
+    font-size: 39px;
+  }
+}
+
+@media(max-width: 480px) {
+  .book {
+    min-height: 420px;
+  }
+
+  .book-page {
+    min-height: 390px;
+    padding: 14px;
+  }
+
+  .book-page img {
+    height: 230px;
+  }
+
+  .book-page h3 {
+    font-size: 22px;
+  }
+}
 </style>
 </head>
+
 <body>
+
+<!-- HEADER -->
 
 <header>
   <div class="eyebrow">LEARN · PREPARE · ACHIEVE</div>
+
   <div class="hero">
     <div class="hero-icon">📘</div>
+
     <div>
       <h1>Our Class Portal</h1>
       <p>A shared place for class information and exam updates.</p>
@@ -175,185 +437,324 @@ footer strong { color: var(--dark); }
 </header>
 
 <main>
-  <!-- LOGIN -->
-  <section class="card" id="login">
-    <h2>Welcome back</h2>
-    <p>Enter the class password to open the student directory and exam schedule.</p>
-    <label for="password"><strong>Class password</strong></label>
-    <input id="password" type="password" placeholder="Enter password"
-           autocomplete="current-password">
-    <button class="primary" onclick="login()">Unlock class portal →</button>
-    <p id="error" style="color:#c62828"></p>
-    <p class="muted">for safety: <strong>put correct option</strong></p>
-    <div class="warning">
-    This is only for education and information purpose 
-    </div>
-  </section>
 
-  <!-- PORTAL -->
-  <section id="portal" class="hidden">
-    <div class="menu" id="menu">
-      <button class="active" onclick="showSection('notices',this)">
-        <span class="emoji">📢</span>
-        Important Notice
-        <small>Announcements</small>
-      </button>
-      <button onclick="showSection('students',this)">
-        <span class="emoji">🎓</span>
-        Khan Academy
-        <small>Student directory</small>
-      </button>
-      <button onclick="showSection('exams',this)">
-        <span class="emoji">🗓️</span>
-        Exam Schedule
-        <small>Subjects and dates</small>
-      </button>
-      <button onclick="showSection('notes',this)">
-        <span class="emoji">📝</span>
-        Notes
-        <small>Study materials</small>
-      </button>
-    </div>
-        
-<button onclick="showSection('directory',this)">
-  <span class="emoji">👥</span>
-  Student Directory
-  <small>Names and roll numbers</small>
-</button>
-    <button onclick="showSection('classbook',this)">
-  <span class="emoji">📖</span>
-  Class Memories
-  <small>25-page photo book</small>
-    </button>
-  
-  </nav>
+<!-- LOGIN -->
 
-    <!-- NOTICE SECTION -->
-    <section class="card content" id="notices">
-      <h2>📢 Important Notice</h2>
-      <p class="muted">Class announcements and reminders.</p>
-      <div id="noticeList"></div>
-    </section>
+<section class="card" id="login">
 
-    <!-- STUDENTS SECTION -->
-    <section class="card content hidden" id="students">
-      <h2>🎓 Khan Academy Students</h2>
-      <p class="muted">Find class members and their Khan Academy usernames.</p>
-      <input id="studentSearch" placeholder="Search student name..."
-             oninput="renderStudents()">
-      <div id="studentList"></div>
-    </section>
+  <h2>Welcome back</h2>
 
-    <!-- EXAMS SECTION -->
-    <section class="card content hidden" id="exams">
-      <h2>🗓️ Exam Schedule</h2>
-      <p class="muted">Check upcoming tests and examination dates.</p>
-      <div id="examList"></div>
-    </section>
-
-    <!-- NOTES SECTION -->
-    <section class="card content hidden" id="notes">
-      <h2>📝 Class Notes</h2>
-      <p class="muted">Revision points and study resources.</p>
-      <div id="noteList"></div>
-    </section>
-    
-<!-- SECTION 5: STUDENT DIRECTORY -->
-<section class="card content hidden" id="directory">
-  <h2>👥 Student Directory</h2>
-  <p class="muted">Search students by name or roll number.</p>
-
-  <input
-    id="directorySearch"
-    placeholder="Search name or roll number..."
-    oninput="renderDirectory()"
-  >
-
-  <div id="directoryList"></div>
-</section>
-    
-<!-- CLASS PHOTO BOOK -->
-<section class="card content hidden" id="classbook">
-
-  <h2>📖 Our Class Memories</h2>
-  <p class="muted">
-    Every page holds a beautiful class memory.
+  <p>
+    Enter the class password to open the student directory
+    and exam schedule.
   </p>
 
-  <div class="book-container">
+  <label for="password">
+    <strong>Class password</strong>
+  </label>
 
-    <div class="book" id="photoBook">
-      <div class="book-page" id="bookPage">
+  <input
+    id="password"
+    type="password"
+    placeholder="Enter password"
+    autocomplete="current-password"
+  >
 
-        <h3>Our Class Memories</h3>
+  <button class="primary" onclick="login()">
+    Unlock class portal →
+  </button>
 
-        <img
-          src="class-photos/page1.jpg"
-          alt="Class memory"
-          id="bookImage"
-        >
+  <p id="error" style="color:#c62828"></p>
 
-        <p id="bookCaption">
-          Welcome to our class photo book!
-        </p>
+  <p class="muted">
+    for safety: <strong>put correct option</strong>
+  </p>
 
-      </div>
-    </div>
-
-    <div class="page-counter" id="pageCounter">
-      Page 1 / 25
-    </div>
-
-    <div class="book-controls">
-
-      <button id="prevPage" onclick="changePage(-1)">
-        ← Previous
-      </button>
-
-      <button id="nextPage" onclick="changePage(1)">
-        Next →
-      </button>
-
-    </div>
-
+  <div class="warning">
+    This is only for education and information purpose
   </div>
 
 </section>
 
-    
-    
+<!-- PORTAL -->
+
+<section id="portal" class="hidden">
+
+  <!-- ALL MENU BUTTONS -->
+
+  <div class="menu" id="menu">
+
+    <button class="active"
+      onclick="showSection('notices',this)">
+
+      <span class="emoji">📢</span>
+      Important Notice
+      <small>Announcements</small>
+
+    </button>
+
+    <button onclick="showSection('students',this)">
+
+      <span class="emoji">🎓</span>
+      Khan Academy
+      <small>Student directory</small>
+
+    </button>
+
+    <button onclick="showSection('exams',this)">
+
+      <span class="emoji">🗓️</span>
+      Exam Schedule
+      <small>Subjects and dates</small>
+
+    </button>
+
+    <button onclick="showSection('notes',this)">
+
+      <span class="emoji">📝</span>
+      Notes
+      <small>Study materials</small>
+
+    </button>
+
+    <button onclick="showSection('directory',this)">
+
+      <span class="emoji">👥</span>
+      Student Directory
+      <small>Names and roll numbers</small>
+
+    </button>
+
+    <button onclick="showSection('classbook',this)">
+
+      <span class="emoji">📖</span>
+      Class Memories
+      <small>25-page photo book</small>
+
+    </button>
+
+  </div>
+
+  <!-- NOTICE SECTION -->
+
+  <section class="card content" id="notices">
+
+    <h2>📢 Important Notice</h2>
+
+    <p class="muted">
+      Class announcements and reminders.
+    </p>
+
+    <div id="noticeList"></div>
+
+  </section>
+
+  <!-- KHAN ACADEMY SECTION -->
+
+  <section class="card content hidden" id="students">
+
+    <h2>🎓 Khan Academy Students</h2>
+
+    <p class="muted">
+      Find class members and their Khan Academy usernames.
+    </p>
+
+    <input
+      id="studentSearch"
+      placeholder="Search student name..."
+      oninput="renderStudents()"
+    >
+
+    <div id="studentList"></div>
+
+  </section>
+
+  <!-- EXAM SECTION -->
+
+  <section class="card content hidden" id="exams">
+
+    <h2>🗓️ Exam Schedule</h2>
+
+    <p class="muted">
+      Check upcoming tests and examination dates.
+    </p>
+
+    <div id="examList"></div>
+
+  </section>
+
+  <!-- NOTES SECTION -->
+
+  <section class="card content hidden" id="notes">
+
+    <h2>📝 Class Notes</h2>
+
+    <p class="muted">
+      Revision points and study resources.
+    </p>
+
+    <div id="noteList"></div>
+
+  </section>
+
+  <!-- STUDENT DIRECTORY -->
+
+  <section class="card content hidden" id="directory">
+
+    <h2>👥 Student Directory</h2>
+
+    <p class="muted">
+      Search students by name or roll number.
+    </p>
+
+    <input
+      id="directorySearch"
+      placeholder="Search name or roll number..."
+      oninput="renderDirectory()"
+    >
+
+    <div id="directoryList"></div>
+
+  </section>
+
+  <!-- NEW PREMIUM CLASS PHOTO BOOK -->
+
+  <section class="card content hidden" id="classbook">
+
+    <div class="book-intro">
+
+      <div class="book-symbol">📖</div>
+
+      <h2>Our Class Memories</h2>
+
+      <p class="muted">
+        25 pages. Countless memories. One unforgettable class.
+      </p>
+
+    </div>
+
+    <div class="book-container">
+
+      <div class="book" id="photoBook">
+
+        <div class="book-page" id="bookPage">
+
+          <h3 id="bookTitle">
+            Our Class Memories
+          </h3>
+
+          <img
+            src="class-photos/IMG-20261027-WA0000.jpg"
+            alt="Our class memory"
+            id="bookImage"
+          >
+
+          <p id="bookCaption">
+            Welcome to our beautiful memories ❤️
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- PAGE COUNTER -->
+
+      <div class="page-counter" id="pageCounter">
+        Page 1 / 25
+      </div>
+
+      <!-- BOOK CONTROLS -->
+
+      <div class="book-controls">
+
+        <button
+          id="prevPage"
+          onclick="changePage(-1)"
+          disabled
+        >
+          ← Previous
+        </button>
+
+        <button
+          id="nextPage"
+          onclick="changePage(1)"
+        >
+          Next →
+        </button>
+
+      </div>
+
+      <div class="book-footer">
+        Made with memories and friendship ❤️
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- LOGOUT -->
+
+  <button class="primary" onclick="logout()">
+    Log out
+  </button>
+
 </section>
 
-    <button class="primary" onclick="logout()">Log out</button>
-  </section>
 </main>
-  
+
+<!-- FOOTER -->
+
 <footer>
+
   <p>Made for our class</p>
-  <p><strong>Created by Ankit Tiwari</strong></p>
+
+  <p>
+    <strong>Created by Ankit Tiwari</strong>
+  </p>
+
   <p>Co-powered by Darpan &amp; Anshu</p>
+
   <p>Teacher: Shri Govind Raut</p>
+
 </footer>
 
 <script>
+
+/* ==================================
+   CLASS PASSWORD
+================================== */
+
 // DEMO PASSWORD ONLY — not real security.
 const CLASS_PASSWORD = "CLASS2026";
 
-// EDIT THESE EXAMPLES WITH APPROVED CLASS INFORMATION.
+
+/* ==================================
+   NOTICES
+================================== */
+
 const notices = [
+
   {
     title: "Welcome to Our Class Portal",
     date: "Class Update",
     text: "Check this section regularly for important announcements."
   },
+
   {
     title: "Study Reminder",
     date: "Reminder",
     text: "Complete your classwork and prepare for upcoming tests."
   }
+
 ];
 
+
+/* ==================================
+   KHAN ACADEMY STUDENTS
+================================== */
+
 const students = [
+
   { name: "Aditi Kuchekar", username: "aditikuch ekar3".replace(" ", "") },
   { name: "Aliya Ansari", username: "aliyaansari259" },
   { name: "Alika Khan", username: "alikakhan6" },
@@ -389,71 +790,106 @@ const students = [
   { name: "Vikas komal Kamat", username: "vikaskamat" },
   { name: "Zohra Shaikh", username: "zohrashaikh6" },
   { name: "Zuber Rajput", username: "zuberrajput" }
+
 ].sort((a, b) => a.name.localeCompare(b.name));
+
+
+/* ==================================
+   EXAM SCHEDULE
+================================== */
+
 const exams = [
+
   {
     subject: "Craft",
     date: "28/10/2026",
     day: "Wednesday",
     details: "First Term Assessment — CCE-01"
   },
+
   {
     subject: "Drawing",
     date: "29/10/2026",
     day: "Thursday",
     details: "First Term Assessment — CCE-01"
   },
+
   {
     subject: "Science",
     date: "30/10/2026",
     day: "Friday",
     details: "First Term Assessment — CCE-01"
   },
+
   {
     subject: "Marathi",
     date: "31/10/2026",
     day: "Saturday",
     details: "First Term Assessment — CCE-01"
   },
+
   {
     subject: "Social Science",
     date: "02/11/2026",
     day: "Monday",
     details: "First Term Assessment — CCE-01"
   },
+
   {
     subject: "Hindi",
     date: "03/11/2026",
     day: "Tuesday",
     details: "First Term Assessment — CCE-01"
   },
+
   {
     subject: "English",
     date: "26/11/2026",
     day: "Thursday",
     details: "First Term Assessment — CCE-01"
   },
+
   {
     subject: "Mathematics",
     date: "27/11/2026",
     day: "Friday",
     details: "First Term Assessment — CCE-01"
   }
+
 ];
+
+
+/* ==================================
+   CLASS NOTES
+================================== */
 
 const notes = [
-  
-{
-  title: "all ss revision — 20 October",
-  text: "Open or download the PDF study notes.",
-  pdf: "notes/DOC-20261020-WA0094.pdf"
-},
-  
-  { title: "Science", text: "upcoming your science revision notes here." },
-  { title: "English", text: "upcoming your English revision notes here." }
+
+  {
+    title: "all ss revision — 20 October",
+    text: "Open or download the PDF study notes.",
+    pdf: "notes/DOC-20261020-WA0094.pdf"
+  },
+
+  {
+    title: "Science",
+    text: "upcoming your science revision notes here."
+  },
+
+  {
+    title: "English",
+    text: "upcoming your English revision notes here."
+  }
+
 ];
 
-  const directoryStudents = [
+
+/* ==================================
+   STUDENT DIRECTORY
+================================== */
+
+const directoryStudents = [
+
   { name: "Aditi Kuchekar", roll: "1" },
   { name: "Aliya Ansari", roll: "2" },
   { name: "Alika Khan", roll: "3" },
@@ -489,221 +925,189 @@ const notes = [
   { name: "Vikas Komal Kamat", roll: "33" },
   { name: "Zohra Shaikh", roll: "34" },
   { name: "Zuber Rajput", roll: "35" }
+
 ];
 
+
+/* ==================================
+   COMMON ITEM FUNCTION
+================================== */
+
+function addItem(container, title, lines) {
+
+  const item = document.createElement("article");
+  item.className = "item";
+
+  const heading = document.createElement("h3");
+  heading.textContent = title;
+
+  item.appendChild(heading);
+
+  lines.forEach(line => {
+
+    const p = document.createElement("p");
+    p.textContent = line;
+
+    item.appendChild(p);
+
+  });
+
+  container.appendChild(item);
+
+}
+
+
+/* ==================================
+   LOGIN
+================================== */
+
+function login() {
+
+  const value = document.getElementById("password").value;
+
+  if (value === CLASS_PASSWORD) {
+
+    document.getElementById("login").classList.add("hidden");
+
+    document.getElementById("portal").classList.remove("hidden");
+
+    document.getElementById("error").textContent = "";
+
+    renderAll();
+
+    showSection(
+      "notices",
+      document.querySelector("#menu button")
+    );
+
+  } else {
+
+    document.getElementById("error").textContent =
+      "Incorrect password. Please try again.";
+
+  }
+
+}
+
+
+/* ENTER KEY LOGIN */
+
+document.getElementById("password").addEventListener("keydown", event => {
+
+  if (event.key === "Enter") {
+    login();
+  }
+
+});
+
+
+/* ==================================
+   LOGOUT
+================================== */
+
+function logout() {
+
+  document.getElementById("portal").classList.add("hidden");
+
+  document.getElementById("login").classList.remove("hidden");
+
+  document.getElementById("password").value = "";
+
+}
+
+
+/* ==================================
+   SECTION NAVIGATION
+================================== */
+
+function showSection(id, button) {
+
+  document.querySelectorAll(".content").forEach(section => {
+
+    section.classList.add("hidden");
+
+  });
+
+  document.getElementById(id).classList.remove("hidden");
+
+  document.querySelectorAll("#menu button").forEach(btn => {
+
+    btn.classList.remove("active");
+
+  });
+
+  button.classList.add("active");
+
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+
+}
+
+
+/* ==================================
+   STUDENT DIRECTORY SEARCH
+================================== */
+
 function renderDirectory() {
+
   const list = document.getElementById("directoryList");
+
   list.replaceChildren();
 
   const query = document.getElementById("directorySearch")
     .value.trim().toLowerCase();
 
   const filtered = directoryStudents.filter(student =>
+
     student.name.toLowerCase().includes(query) ||
     student.roll.includes(query)
+
   );
 
   if (filtered.length === 0) {
+
     const message = document.createElement("p");
+
     message.textContent = "No students found.";
+
     list.appendChild(message);
+
     return;
+
   }
 
   filtered.forEach(student => {
-    addItem(list, "Roll No. " + student.roll, [student.name]);
-  });
-}
-function login() {
-  const value = document.getElementById("password").value;
-  if (value === CLASS_PASSWORD) {
-    document.getElementById("login").classList.add("hidden");
-    document.getElementById("portal").classList.remove("hidden");
-    document.getElementById("error").textContent = "";
-    renderAll();
-  } else {
-    document.getElementById("error").textContent =
-      "Incorrect password. Please try again.";
-  }
-}
 
-document.getElementById("password").addEventListener("keydown", event => {
-  if (event.key === "Enter") login();
-});
+    addItem(
+      list,
+      "Roll No. " + student.roll,
+      [student.name]
+    );
 
-
-  
-function logout() {
-  document.getElementById("portal").classList.add("hidden");
-  document.getElementById("login").classList.remove("hidden");
-  document.getElementById("password").value = "";
-}
-
-function showSection(id, button) {
-  document.querySelectorAll(".content").forEach(section => {
-    section.classList.add("hidden");
-  });
-  document.getElementById(id).classList.remove("hidden");
-
-  document.querySelectorAll("#menu button").forEach(btn => {
-    btn.classList.remove("active");
-  });
-  button.classList.add("active");
-
-  window.scrollTo({ top: 0, behavior: "smooth" });
-}
-
-function addItem(container, title, lines) {
-  const item = document.createElement("article");
-  item.className = "item";
-
-  const heading = document.createElement("h3");
-  heading.textContent = title;
-  item.appendChild(heading);
-
-  lines.forEach(line => {
-    const p = document.createElement("p");
-    p.textContent = line;
-    item.appendChild(p);
   });
 
-  container.appendChild(item);
 }
 
-function renderAll() {
-  const noticeList = document.getElementById("noticeList");
-  noticeList.replaceChildren();
-  notices.forEach(n => addItem(noticeList, n.title, [n.date, n.text]));
 
-  renderStudents();
+/* ==================================
+   KHAN ACADEMY SEARCH
+================================== */
 
-  const examList = document.getElementById("examList");
-  examList.replaceChildren();
-  exams.forEach(e => addItem(examList, e.subject, [e.date, e.details]));
-
-  
-// YOUR 25-PAGE CLASS PHOTO BOOK
-
-const bookPages = [
-  { image: "IMG-20261027-WA0000.jpg", caption: "Our Class Memories" },
-  { image: "page2.jpg", caption: "Beautiful Memories" },
-  { image: "page3.jpg", caption: "Our Classroom" },
-  { image: "page4.jpg", caption: "Friends Forever" },
-  { image: "page5.jpg", caption: "School Days" },
-  { image: "page6.jpg", caption: "Our Group Photos" },
-  { image: "page7.jpg", caption: "Happy Moments" },
-  { image: "page8.jpg", caption: "Class Activities" },
-  { image: "page9.jpg", caption: "Our Teachers" },
-  { image: "page10.jpg", caption: "Fun Together" },
-  { image: "page11.jpg", caption: "Unforgettable Days" },
-  { image: "page12.jpg", caption: "Class Celebration" },
-  { image: "page13.jpg", caption: "Our Friends" },
-  { image: "page14.jpg", caption: "School Memories" },
-  { image: "page15.jpg", caption: "Special Moments" },
-  { image: "page16.jpg", caption: "Our Adventures" },
-  { image: "page17.jpg", caption: "Class Events" },
-  { image: "page18.jpg", caption: "Together Forever" },
-  { image: "page19.jpg", caption: "Happy Faces" },
-  { image: "page20.jpg", caption: "Golden Memories" },
-  { image: "page21.jpg", caption: "Our Best Days" },
-  { image: "page22.jpg", caption: "Class Memories" },
-  { image: "page23.jpg", caption: "Amazing Friends" },
-  { image: "page24.jpg", caption: "Never Forget" },
-  { image: "page25.jpg", caption: "The End ❤️" }
-];
-
-let currentPage = 0;
-
-function displayPage() {
-
-  const page = bookPages[currentPage];
-
-  const bookPage = document.getElementById("bookPage");
-
-  // Restart animation
-  bookPage.style.animation = "none";
-  void bookPage.offsetWidth;
-  bookPage.style.animation = "pageOpen 0.5s ease";
-
-  document.getElementById("bookImage").src =
-    "class-photos/" + page.image;
-
-  document.getElementById("bookCaption").textContent =
-    page.caption;
-
-  document.getElementById("pageCounter").textContent =
-    "Page " + (currentPage + 1) + " / 25";
-
-  document.getElementById("prevPage").disabled =
-    currentPage === 0;
-
-  document.getElementById("nextPage").disabled =
-    currentPage === 24;
-}
-
-function changePage(direction) {
-
-  const next = currentPage + direction;
-
-  if (next < 0 || next >= bookPages.length) return;
-
-  currentPage = next;
-
-  displayPage();
-}
-
-// Show first page
-displayPage();
-  
-const noteList = document.getElementById("noteList");
-  noteList.replaceChildren();
-  notes.forEach(n => addItem(noteList, n.title, [n.text]));
-}
-
-notes.forEach(n => {
-  addItem(noteList, n.title, [n.text]);
-
-  const item = noteList.lastElementChild;
-
-  if (n.pdf) {
-    const link = document.createElement("a");
-    link.href = n.pdf;
-    link.target = "_blank";
-    link.rel = "noopener";
-    link.textContent = "📄 Open PDF Notes";
-    link.style.display = "inline-block";
-    link.style.marginTop = "10px";
-    link.style.color = "#176ba7";
-    link.style.fontWeight = "bold";
-
-    item.appendChild(link);
-  }
-});
-  
 function renderStudents() {
-  const list = document.getElementById("studentList");
-  list.replaceChildren();
 
-  const query = document.getElementById("studentSearch").value
-    .trim().toLowerCase();
+  const list = document.getElementById("studentList");
 
-  const filtered = students.filter(s =>
-    s.name.toLowerCase().includes(query)
-  );
+  list.replaceChildren();
 
-  if (filtered.length === 0) {
-    const p = document.createElement("p");
-    p.textContent = "No students found.";
-    list.appendChild(p);
-    return;
-  }
+  const query = document.getElementById("studentSearch")
+    .value.trim().toLowerCase();
 
-  filtered.forEach(s =>
-    addItem(list, s.name, ["Khan Academy username: " + s.username])
-  );
-}
+  const filtered = students.filter(s =>
 
-renderAll();
-</script>
-</body>
-</html>
+    s.name.toLowerCase().includes(query)
+
+  );
+
+  if (f
