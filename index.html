@@ -1417,4 +1417,96 @@ function renderAll(){
 
  nl.replaceChildren();
 
- notices.forEach(n
+ notices.forEach(n=>{
+
+  addItem(
+   nl,
+   n.title,
+   [n.date,n.text]
+  );
+
+ });
+
+
+ /* KHAN ACADEMY */
+
+ renderStudents();
+
+
+ /* EXAM SCHEDULE */
+
+ const el=document.getElementById("examList");
+
+ el.replaceChildren();
+
+ exams.forEach(e=>{
+
+  addItem(
+   el,
+   e.subject,
+   [e.date,e.day,e.details]
+  );
+
+ });
+
+
+ /* CLASS NOTES */
+
+ const nt=document.getElementById("noteList");
+
+ nt.replaceChildren();
+
+ notes.forEach(n=>{
+
+  addItem(
+   nt,
+   n.title,
+   [n.text]
+  );
+
+  if(n.pdf){
+
+   const a=document.createElement("a");
+
+   a.href=n.pdf;
+
+   a.target="_blank";
+
+   a.rel="noopener";
+
+   a.textContent="📄 Open PDF Notes";
+
+   a.style.cssText=
+   "display:inline-block;margin-top:10px;color:#176ba7;font-weight:bold";
+
+   nt.lastElementChild.appendChild(a);
+
+  }
+
+ });
+
+
+ /* STUDENT DIRECTORY */
+
+ renderDirectory();
+
+
+ /* CLASS MEMORY BOOK */
+
+ displayPage();
+
+
+ /* GREEN SCHOOL BOOK */
+
+ displayGreenPage();
+
+
+ /* GREEN SCHOOL QUIZ */
+
+ renderQuiz();
+
+}
+
+</script>
+</body>
+</html>
